@@ -630,84 +630,7 @@ section.audio-tool {
 .sos-live-btn:hover { background: #FFDADA; }
 
 /* ================================================================= */
-/* 8. INVESTOR & BUSINESS BRIEFING (VENTURE PITCH & UNIT ECONOMICS)  */
-/* ================================================================= */
-section.investor {
-  padding: 6rem 0;
-  background: linear-gradient(180deg, #FAF4EB 0%, #F5ECF4 100%);
-  border-top: 2px solid var(--gold);
-  border-bottom: 1px solid var(--line);
-}
-.deck-card {
-  background: #FFFFFF;
-  border-radius: 24px;
-  padding: 40px 48px;
-  box-shadow: 0 14px 40px rgba(76, 53, 80, 0.09);
-  border: 1px solid var(--line);
-  margin-bottom: 2rem;
-}
-.investor-badge-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-}
-.kpi-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
-  margin: 2rem 0;
-}
-.kpi-box {
-  background: var(--bg-mid);
-  border-radius: 16px;
-  padding: 20px;
-  border: 1px solid var(--line);
-  text-align: center;
-}
-.kpi-num {
-  font-family: var(--serif);
-  font-weight: 700;
-  font-size: 2.1rem;
-  color: var(--teal-dark);
-  line-height: 1.1;
-  margin-bottom: 4px;
-}
-.kpi-label {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--ink-soft);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.biz-pillars {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.75rem;
-  margin-top: 2rem;
-}
-.pillar-card {
-  background: var(--bg-top);
-  border-radius: 16px;
-  padding: 22px;
-  border: 1px solid var(--line-dotted);
-}
-.pillar-card h4 {
-  color: var(--ink);
-  font-size: 1.1rem;
-  margin-bottom: 8px;
-}
-.pillar-card p {
-  font-size: 0.88rem;
-  color: var(--ink-soft);
-  line-height: 1.5;
-}
-
-/* ================================================================= */
-/* 9. PRICING & COMMERCIAL PACKAGES (CLEAN BUTTONS IN 1 ROW)         */
+/* 8. PRICING & PACKAGES (CLEAN BUTTONS IN 1 ROW)                    */
 /* ================================================================= */
 section.pricing {
   padding: 5.5rem 0;
@@ -902,7 +825,7 @@ footer .wrap {
   .hero-grid { grid-template-columns: 1fr; text-align: center; }
   .hero-copy { align-items: center; }
   .hero-trust-bar { justify-content: center; }
-  .breakdown-grid, .senses-grid, .kpi-grid, .biz-pillars, .reviews-grid, .faq-grid {
+  .breakdown-grid, .senses-grid, .reviews-grid, .faq-grid {
     grid-template-columns: 1fr;
   }
   .nav-links { display: none; }
@@ -965,7 +888,6 @@ footer .wrap {
       <a href="#senses" class="nav-link">The 8 Senses</a>
       <a href="#inside" class="nav-link">Worksheets</a>
       <a href="#web-companion" class="nav-link">Web Audio</a>
-      <a href="#investor" class="nav-link highlight">Investor Deck ↗</a>
       <a href="#pricing" class="nav-link">Pricing</a>
     </nav>
 
@@ -1409,74 +1331,12 @@ footer .wrap {
 </section>
 
 <!-- ================================================================= -->
-<!-- INVESTOR & BUSINESS BRIEFING SECTION                             -->
-<!-- ================================================================= -->
-<section class="investor" id="investor">
-  <div class="wrap">
-    <div class="investor-badge-row">
-      <span class="pill-badge launch">Executive Pitch &amp; Market Memo</span>
-      <span style="font-size: 0.88rem; color: var(--ink-sub); font-weight:600;">Confidential · Project Lunelle</span>
-    </div>
-
-    <div class="deck-card">
-      <h2>The Business Case for Neurodivergent-Affirming Planning</h2>
-      <div class="gold-pill"></div>
-      <p class="lead">
-        Traditional productivity software and stationery systematically fail neurodivergent adults because they treat executive dysfunction as a moral failing. Lunelle captures an underserved, high-loyalty demographic with unprecedented unit economics.
-      </p>
-
-      <div class="kpi-grid">
-        <div class="kpi-box">
-          <div class="kpi-num">1.2B</div>
-          <div class="kpi-label">Global Neurodivergent Pop. (15–20%)</div>
-        </div>
-        <div class="kpi-box">
-          <div class="kpi-num">$13.4B</div>
-          <div class="kpi-label">Digital Planning &amp; Wellness TAM</div>
-        </div>
-        <div class="kpi-box">
-          <div class="kpi-num">96.4%</div>
-          <div class="kpi-label">Gross Margin on Digital PDF Kits</div>
-        </div>
-        <div class="kpi-box">
-          <div class="kpi-num">34%</div>
-          <div class="kpi-label">Target Multi-Product Attach Rate</div>
-        </div>
-      </div>
-
-      <div class="biz-pillars">
-        <div class="pillar-card">
-          <h4>1. Organic Growth &amp; Viral CAC</h4>
-          <p>
-            Sensory overload infographics and unboxing reels generate high organic save-and-share rates on Pinterest and TikTok. Customer acquisition cost (CAC) is a fraction of traditional direct-response wellness brands.
-          </p>
-        </div>
-
-        <div class="pillar-card">
-          <h4>2. Ecosystem LTV Expansion</h4>
-          <p>
-            The Sensory Planner serves as an entry bridge from free lead magnets (Dopamine Menu) into the $18.00 Complete Sanctuary Bundle, with an expansion roadmap into subscription iPad apps and physical keepsake editions.
-          </p>
-        </div>
-
-        <div class="pillar-card">
-          <h4>3. Defensible IP &amp; Character Moat</h4>
-          <p>
-            Unlike generic Canva templates, Lunelle owns a proprietary 3D-illustrated character asset library and an authentic neurodivergent brand voice that creates fierce emotional brand equity.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================================================================= -->
-<!-- PRICING & COMMERCIAL PACKAGES (100% 1-ROW BUTTONS)                -->
+<!-- PRICING & PACKAGES (100% 1-ROW BUTTONS)                           -->
 <!-- ================================================================= -->
 <section class="pricing" id="pricing">
   <div class="wrap">
     <div class="sec-header">
-      <span class="pill-badge teal">Transparent Commercial Pricing</span>
+      <span class="pill-badge teal">Simple, Transparent Pricing</span>
       <h2 style="margin-top: 0.85rem;">Choose your sanctuary package</h2>
       <div class="gold-pill center"></div>
       <p class="lead">Instant digital delivery. Print it once, use it for a lifetime.</p>
@@ -1528,32 +1388,8 @@ footer .wrap {
           </ul>
         </div>
         <div style="margin-top: 1.5rem;">
-          <a href="#investor" class="btn" style="width:100%;">
+          <a href="../Lunelle_Sensory_Self_Care_Planner.pdf" target="_blank" class="btn" style="width:100%;">
             Get Complete Bundle · $18.00
-          </a>
-        </div>
-      </div>
-
-      <!-- Tier 3 (Investor & Physical Keepsake Concept) -->
-      <div class="pricing-card">
-        <div>
-          <span class="pill-badge">Physical Keepsake Edition</span>
-          <h3 style="margin-top: 0.75rem;">Collector’s Box &amp; Stand</h3>
-          <p style="font-size: 0.85rem; color: var(--ink-sub); margin-top: 4px;">D2C Physical Keepsake (Investor Prototype).</p>
-          <div class="price-val">$34.00</div>
-          <span class="price-period">Physical production roadmap / Pre-order</span>
-
-          <ul class="feature-list">
-            <li><span>✓</span> Includes all Digital Kits &amp; Web Companions</li>
-            <li><span>✓</span> <strong>Solid European Oak Desk Stand</strong> (Angled slot)</li>
-            <li><span>✓</span> <strong>350 gsm Velvet Touch Artboard</strong> cards</li>
-            <li><span>✓</span> Gold foil stamped magnetic keepsake box</li>
-            <li><span>✓</span> 3 sheets of tactile vinyl Lunelle die-cut stickers</li>
-          </ul>
-        </div>
-        <div style="margin-top: 1.5rem;">
-          <a href="#investor" class="btn ghost" style="width:100%;">
-            View Physical Roadmap
           </a>
         </div>
       </div>

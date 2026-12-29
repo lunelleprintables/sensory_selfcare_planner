@@ -302,7 +302,8 @@ header.top .wrap {
   white-space: nowrap; /* Never split menu item words */
   transition: all 0.18s ease;
 }
-.nav-link:hover {
+section[id] { scroll-margin-top: 88px; }
+.nav-link:hover, .nav-link.is-active {
   color: var(--teal-dark);
   background: rgba(43, 142, 141, 0.08);
 }
@@ -1664,5 +1665,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 })();
 </script>
 
+<script>(function(){var ls=[].slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));ls.forEach(function(a){a.addEventListener('click',function(){ls.forEach(function(x){x.classList.remove('is-active');});a.classList.add('is-active');});});})();</script>
 </body>
 </html>
